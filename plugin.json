@@ -1,0 +1,11 @@
+{
+  "name": "xiaoyu-console",
+  "displayName": "夕小语控制台 (Companion Sidecar)",
+  "version": "1.0.0",
+  "description": "Antigravity 右边栏实时控制台 Sidecar 插件：将本地 QQ 陪伴机器人 / AstrBot WebUI 控制台无缝嵌入 Antigravity 右侧边栏。",
+  "suggestedPrompts": [
+    "打开夕小语控制台面板",
+    "查看机器人最近冲浪刷到了什么",
+    "微调一下机器人的人设与配置"
+  ]
+}
